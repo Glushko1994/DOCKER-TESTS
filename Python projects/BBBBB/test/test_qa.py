@@ -1,6 +1,6 @@
 
-from HomePage import HomePage
-from ElemetSelect import ElementSelect
+from pages.HomePage import HomePage
+from pages.ElemetSelect import ElementSelect
 
 def test_browser(browser):
     home_page = HomePage(browser)
