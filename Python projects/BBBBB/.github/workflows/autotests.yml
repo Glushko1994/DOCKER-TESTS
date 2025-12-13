@@ -4,12 +4,12 @@ on:
   workflow_dispatch:
     inputs:
       deployment_target:
-        description: select tests to run
+        description: 'select tests to run'
         required: true
         type: choice
-        default: all
+        default: 'all'
         options:
-          - all
+          - 'all'
 
 jobs:
   run-tests:
